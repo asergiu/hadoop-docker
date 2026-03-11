@@ -51,8 +51,6 @@ if [ "$MULTIHOMED_NETWORK" = "1" ]; then
     addProperty /etc/hadoop/hdfs-site.xml dfs.namenode.https-bind-host 0.0.0.0
     addProperty /etc/hadoop/hdfs-site.xml dfs.client.use.datanode.hostname true
     addProperty /etc/hadoop/hdfs-site.xml dfs.datanode.use.datanode.hostname true
-    addProperty /etc/hadoop/hdfs-site.xml dfs.hosts dfs.hosts
-    addProperty /etc/hadoop/hdfs-site.xml dfs.hosts.exclude dfs.hosts.exclude
     addProperty /etc/hadoop/hdfs-site.xml dfs.blocksize 524288
     
 

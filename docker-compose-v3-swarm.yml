@@ -1,4 +1,4 @@
-version: '3'
+version: '3.8'
 
 services:
   namenode:
@@ -104,6 +104,8 @@ services:
     deploy:
       mode: replicated
       replicas: 1
+      restart_policy:
+        condition: on-failure
       placement:
         constraints:
           - node.role == manager
@@ -119,4 +121,5 @@ volumes:
 networks:
   hadoop:
     driver: overlay
+    attachable: true
     # external: true
